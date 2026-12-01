@@ -2,9 +2,22 @@
 // so adding a future project means adding one entry here (plus its own
 // dedicated page under /projets/<slug>/), never rewriting the index page.
 
-import { AMAZON_BOOK_URL, AMAZON_GUIDE_URL, AMAZON_OVERTHINKING_FR_URL, ONDINE } from '../config/site.js';
+import { AMAZON_GB_NOEL_FR_URL, AMAZON_BOOK_URL, AMAZON_GUIDE_URL, AMAZON_OVERTHINKING_FR_URL, ONDINE } from '../config/site.js';
 
 export const projects = [
+  {
+    slug: 'gribouille-et-biscuit-noel',
+    title: 'Gribouille & Biscuit',
+    tome: "Le Noël le plus fou de l'atelier : histoire, coloriages et jeux, dès 4 ans",
+    author: 'KOLA Idées',
+    status: 'published',
+    label: 'Jeunesse',
+    summary:
+      "Un livre de Noël pour les 4-8 ans : une histoire drôle et tendre illustrée en couleur, 16 grands coloriages et 10 jeux.",
+    href: '/projets/gribouille-et-biscuit-noel/',
+    cover: '/covers/gribouille-et-biscuit-noel.jpg',
+    amazonUrl: AMAZON_GB_NOEL_FR_URL,
+  },
   {
     slug: 'arrete-de-trop-penser',
     title: 'Arrête de trop penser',

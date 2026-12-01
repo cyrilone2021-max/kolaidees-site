@@ -52,6 +52,18 @@ export const PAGES = [
     lang: 'en',
     translationKey: 'overthinking',
   },
+  {
+    name: 'projetGribouilleEtBiscuitNoel',
+    path: '/projets/gribouille-et-biscuit-noel/',
+    lang: 'fr',
+    translationKey: 'gb-noel',
+  },
+  {
+    name: 'scribbleAndBiscuit',
+    path: '/scribble-and-biscuit/',
+    lang: 'en',
+    translationKey: 'gb-noel',
+  },
   { name: 'aPropos', path: '/a-propos/', lang: 'fr', translationKey: 'about' },
   { name: 'aboutEn', path: '/en/about/', lang: 'en', translationKey: 'about' },
   { name: 'politiqueDeConfidentialite', path: '/politique-de-confidentialite/', lang: 'fr' },

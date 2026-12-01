@@ -18,6 +18,13 @@ export const AMAZON_GUIDE_URL = 'https://www.amazon.fr/dp/B0HQD4M6GS';
 export const AMAZON_OVERTHINKING_FR_URL = 'https://www.amazon.fr/dp/B0HR3V2LPD';
 export const AMAZON_OVERTHINKING_US_URL = 'https://www.amazon.com/dp/B0HR2T6VWR?tag=cyril0e3-20';
 
+// Christmas kids' book « Gribouille & Biscuit » (FR, ISBN 9798147935255) and
+// « Scribble & Biscuit » (US, ISBN 9798147942727), paperbacks submitted to
+// KDP on 1/12/2026. Until the ASINs are known, link to the Amazon search for
+// the ISBN (it lands on the book once it is live); swap for /dp/<ASIN> then.
+export const AMAZON_GB_NOEL_FR_URL = 'https://www.amazon.fr/s?k=9798147935255';
+export const AMAZON_GB_NOEL_US_URL = 'https://www.amazon.com/s?k=9798147942727&tag=cyril0e3-20';
+
 // English (US) edition — "Daring Artistic Madness" — already published on
 // KDP. URLs are the standard Amazon /dp/<ASIN> form built from the two
 // official ASINs provided for this edition (Kindle: B0HLVTC57T, Paperback:
