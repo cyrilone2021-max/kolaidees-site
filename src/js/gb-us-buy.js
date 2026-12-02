@@ -1,6 +1,6 @@
 import { AMAZON_GB_NOEL_US_URL } from '../config/site.js';
 
-// "Scribble & Biscuit" (US) buy buttons. The HTML ships them as inert
+// "The Craziest Christmas in the Art Studio" (US) buy buttons. The HTML ships them as inert
 // "Coming soon on Amazon" placeholders ([data-gb-us-buy] holds the real
 // label). Once AMAZON_GB_NOEL_US_URL is set in src/config/site.js, each one
 // becomes a real Amazon link with that label — no HTML edit needed.

@@ -19,7 +19,7 @@ export const AMAZON_OVERTHINKING_FR_URL = 'https://www.amazon.fr/dp/B0HR3V2LPD';
 export const AMAZON_OVERTHINKING_US_URL = 'https://www.amazon.com/dp/B0HR2T6VWR?tag=cyril0e3-20';
 
 // Christmas kids' book « Gribouille & Biscuit » (FR, ISBN 9798147935255) and
-// « Scribble & Biscuit » (US, ISBN 9798147942727), paperbacks submitted to
+// « The Craziest Christmas in the Art Studio » (US, ISBN 9798147942727), paperbacks submitted to
 // KDP on 1/12/2026. FR paperback live since 1/12 (ASIN B0HTHD5WSR). The US
 // one is still in review and not on amazon.com yet (its ISBN search returned
 // no result on 2/12): empty until its ASIN is known, so the English buttons
