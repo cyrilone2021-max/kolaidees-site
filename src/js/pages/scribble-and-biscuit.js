@@ -1,18 +1,20 @@
 import '../../css/style.css';
 import { renderHeader, renderFooter, renderSocialLinks } from '../layout.js';
 import { initTracking } from '../tracking.js';
+import { initGbUsBuy } from '../gb-us-buy.js';
 import { AMAZON_GB_NOEL_US_URL } from '../../config/site.js';
 
 // English page for the Christmas kids' book "Scribble & Biscuit".
-renderHeader('scribble-and-biscuit', 'en', { label: 'Get the book', url: AMAZON_GB_NOEL_US_URL });
+// Until the US edition is on amazon.com, the header keeps its default
+// "Amazon author page" button instead of a dead "Get the book" link.
+renderHeader(
+  'scribble-and-biscuit',
+  'en',
+  AMAZON_GB_NOEL_US_URL ? { label: 'Get the book', url: AMAZON_GB_NOEL_US_URL } : undefined
+);
 renderFooter('en');
 renderSocialLinks(document.getElementById('social-links-root'));
-
-// The shared EN header's "Get the book" button points to Daring Artistic
-// Madness; on this page it must open Scribble & Biscuit instead.
-document
-  .querySelectorAll('#site-header a.btn-primary')
-  .forEach((a) => a.setAttribute('href', AMAZON_GB_NOEL_US_URL));
+initGbUsBuy();
 
 // Anonymous audience events for 1CLIC Control Tower (see tracking.js).
 initTracking();

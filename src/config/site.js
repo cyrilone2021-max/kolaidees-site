@@ -21,9 +21,12 @@ export const AMAZON_OVERTHINKING_US_URL = 'https://www.amazon.com/dp/B0HR2T6VWR?
 // Christmas kids' book « Gribouille & Biscuit » (FR, ISBN 9798147935255) and
 // « Scribble & Biscuit » (US, ISBN 9798147942727), paperbacks submitted to
 // KDP on 1/12/2026. FR paperback live since 1/12 (ASIN B0HTHD5WSR). The US
-// one is still in review: it links to the ISBN search until its ASIN is known.
+// one is still in review and not on amazon.com yet (its ISBN search returned
+// no result on 2/12): empty until its ASIN is known, so the English buttons
+// show "Coming soon on Amazon" instead of an empty search (see
+// src/js/gb-us-buy.js). Once live: 'https://www.amazon.com/dp/<ASIN>?tag=cyril0e3-20'.
 export const AMAZON_GB_NOEL_FR_URL = 'https://www.amazon.fr/dp/B0HTHD5WSR';
-export const AMAZON_GB_NOEL_US_URL = 'https://www.amazon.com/s?k=9798147942727&tag=cyril0e3-20';
+export const AMAZON_GB_NOEL_US_URL = '';
 
 // English (US) edition — "Daring Artistic Madness" — already published on
 // KDP. URLs are the standard Amazon /dp/<ASIN> form built from the two
